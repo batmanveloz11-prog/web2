@@ -3,7 +3,7 @@
 
 // ---------- Configuración ----------
 // Cuando tengas el backend en AwardSpace, pon tu dirección y cambia USAR_DEMO a false
-const URL_API = "https://katanas.atwebpages.com/api/";
+const URL_API = "http://katanas.atwebpages.com/api/";
 const USAR_DEMO = false;
 // ---------- Elementos del HTML ----------
 const inputBuscar = document.getElementById("Buscar");
