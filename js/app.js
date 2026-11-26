@@ -3,7 +3,14 @@
 
 // ---------- Configuración ----------
 // Cuando tengas el backend en AwardSpace, pon tu dirección y cambia USAR_DEMO a false
-const URL_API = "https://katanas.atwebpages.com/api/";
+let URL_API;
+if (location.hostname.endsWith("netlify.app")) {
+    URL_API = "/api/";
+} else if (location.hostname === "localhost" || location.hostname === "127.0.0.1") {
+    URL_API = "http://localhost/web/api/php/"; // tu XAMPP
+} else {
+    URL_API = "http://katanas.atwebpages.com/api/";
+}
 const USAR_DEMO = false;
 // ---------- Elementos del HTML ----------
 const inputBuscar = document.getElementById("Buscar");
