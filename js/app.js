@@ -4,9 +4,7 @@
 // ---------- Configuración ----------
 // Cuando tengas el backend en AwardSpace, pon tu dirección y cambia USAR_DEMO a false
 let URL_API;
-if (location.hostname.endsWith("netlify.app")) {
-    URL_API = "/api/";
-} else if (location.hostname === "localhost" || location.hostname === "127.0.0.1") {
+if (location.hostname === "localhost" || location.hostname === "127.0.0.1") {
     URL_API = "http://localhost/web/api/php/"; // tu XAMPP
 } else {
     URL_API = "http://katanas.atwebpages.com/api/";
@@ -37,13 +35,6 @@ const usos = ["Combate", "Iaido", "Tameshigiri (corte)", "Coleccion", "Ceremonia
 let katanas = [];
 let idEditando = null; // null = agregando, con valor = editando
 
-// Datos de prueba (solo se usan si USAR_DEMO es true)
-let datosDemo = [
-    { id: 1, nombre: "Kuro Tsuki", forgador: "Masamune", acero: "Tamahagane", filo: "Midare (ondulado)", uso: "Coleccion" },
-    { id: 2, nombre: "Shiro Kaze", forgador: "Muramasa", acero: "1095", filo: "Suguha (recto)", uso: "Iaido" },
-    { id: 3, nombre: "Ibuki", forgador: "Kotetsu", acero: "T10", filo: "Gunome (dientes)", uso: "Tameshigiri (corte)" }
-];
-let siguienteId = 4;
 
 // ---------- Funciones ----------
 
