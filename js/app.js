@@ -7,7 +7,7 @@ let URL_API;
 if (location.hostname === "localhost" || location.hostname === "127.0.0.1") {
     URL_API = "http://localhost/web/api/php/"; // tu XAMPP
 } else {
-    URL_API = "http://katanas.atwebpages.com/api/";
+    URL_API = "https://katanas.atwebpages.com/api/";
 }
 const USAR_DEMO = false;
 // ---------- Elementos del HTML ----------
